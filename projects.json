@@ -5,7 +5,7 @@
     "version": "v1.0",
     "category": "Web",
     "published": true,
-    "pinned": false,
+    "pinned": true,
     "liveUrl": "",
     "apkUrl": "",
     "repoUrl": "",
