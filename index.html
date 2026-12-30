@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Ruturaj Madewar</title>
+    <meta
+      name="description"
+      content="I build web and Android apps with AI, and I'm learning Python. Based in Maharashtra, India."
+    />
+    <meta property="og:title" content="Ruturaj Madewar" />
+    <meta
+      property="og:description"
+      content="I build web and Android apps with AI, and I'm learning Python. Based in Maharashtra, India."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body id="top">
+    <div id="app-viewport" class="app-viewport">
+      <!-- SCREEN 1: H3 Minimalist Index Home -->
+      <div id="screen-home" class="screen screen-home is-current">
+        <div class="container home-container">
+          <header class="home-hero">
+            <h1 class="home-title">Ruturaj Madewar</h1>
+            <p class="home-intro">
+              I build web and Android apps with AI, and I'm learning Python. Based in Maharashtra, India.
+            </p>
+          </header>
+
+          <nav class="index-list" aria-label="Primary index">
+            <a href="#projects" id="index-projects-link" class="index-row">
+              <span class="index-label">Projects</span>
+              <span class="index-right" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 20 20" fill="none">
+                  <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#now" class="index-row">
+              <span class="index-label">Now &amp; Learning</span>
+              <span class="index-right" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 20 20" fill="none">
+                  <path d="M10 4.5v11M5.5 11L10 15.5 14.5 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#about" class="index-row">
+              <span class="index-label">About</span>
+              <span class="index-right" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 20 20" fill="none">
+                  <path d="M10 4.5v11M5.5 11L10 15.5 14.5 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://github.com/ruturaj-madewar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="index-row"
+            >
+              <span class="index-label">GitHub</span>
+              <span class="index-right" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 20 20" fill="none">
+                  <path d="M6 14L14 6M14 6H7.5M14 6v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <div class="index-row index-row-email">
+              <div class="index-email-info">
+                <span class="index-label">Email</span>
+                <a href="mailto:ruturajmadewar.dev@gmail.com" class="index-email-link">
+                  ruturajmadewar.dev@gmail.com
+                </a>
+              </div>
+              <button type="button" id="copy-email-btn" class="btn-copy">
+                <span id="copy-email-label">Copy</span>
+              </button>
+            </div>
+          </nav>
+
+          <main class="home-sections">
+            <section id="now" class="home-section" aria-labelledby="now-heading">
+              <h2 id="now-heading" class="section-heading">Now &amp; Learning</h2>
+              <div class="detail-list">
+                <div class="detail-row">
+                  <h3 class="detail-title">Python</h3>
+                  <p class="detail-copy">
+                    Learning Python properly so I understand what's happening under the hood, not just what AI writes.
+                  </p>
+                </div>
+                <div class="detail-row">
+                  <h3 class="detail-title">Working around AI</h3>
+                  <p class="detail-copy">
+                    I don't train AI models. I just like building simple, useful apps around them.
+                  </p>
+                </div>
+                <div class="detail-row">
+                  <h3 class="detail-title">Shipping here</h3>
+                  <p class="detail-copy">
+                    Cleaning up my projects and uploading them to this site one by one.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section id="about" class="home-section" aria-labelledby="about-heading">
+              <h2 id="about-heading" class="section-heading">About</h2>
+              <div class="prose">
+                <p>
+                  Hi, I'm Ruturaj. I like building apps and seeing them actually work.
+                </p>
+                <p>
+                  Honestly, most of the web and Android apps I've built so far were made with the help of AI. I really like working around AI, and right now I'm learning Python fundamentals and reading more code so I can build and fix things properly on my own too.
+                </p>
+                <p>
+                  When I'm not messing with app ideas, I'm usually playing mobile cricket matches with my friends.
+                </p>
+              </div>
+
+              <div class="skills-list" aria-label="Skills">
+                <div class="skill-row">
+                  <span class="skill-label">What I use now</span>
+                  <span class="skill-value">Python (basics), Building with AI, HTML &amp; CSS, GitHub</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-label">Learning next</span>
+                  <span class="skill-value">JavaScript, Kotlin, AI APIs</span>
+                </div>
+              </div>
+            </section>
+
+            <section id="contact" class="home-section contact-section" aria-labelledby="contact-heading">
+              <div class="contact-card">
+                <h2 id="contact-heading" class="section-heading">Contact</h2>
+                <p class="section-intro">
+                  Want to say hi, share feedback, or talk about an app idea? Email is the best way to reach me.
+                </p>
+
+                <button
+                  type="button"
+                  id="toggle-message-btn"
+                  class="btn btn-espresso-primary contact-toggle"
+                  aria-expanded="false"
+                  aria-controls="message-collapse"
+                >
+                  <span>Write a Message</span>
+                  <svg class="icon icon-sm chevron-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+
+                <div id="message-collapse" class="collapse-region" aria-hidden="true">
+                  <div class="collapse-inner">
+                    <form id="contact-form" class="contact-form" novalidate>
+                      <div class="field">
+                        <label for="contact-name" class="field-label">Name</label>
+                        <input
+                          type="text"
+                          id="contact-name"
+                          name="name"
+                          class="field-input"
+                          autocomplete="name"
+                          placeholder="Your name"
+                          maxlength="80"
+                          required
+                        />
+                      </div>
+                      <div class="field">
+                        <label for="contact-message" class="field-label">Message</label>
+                        <textarea
+                          id="contact-message"
+                          name="message"
+                          class="field-input field-textarea"
+                          rows="4"
+                          placeholder="What would you like to talk about?"
+                          maxlength="2000"
+                          required
+                        ></textarea>
+                      </div>
+                      <p id="contact-error" class="form-error" role="alert" hidden></p>
+                      <div class="form-actions">
+                        <button type="submit" class="btn btn-espresso-primary">Open Email Draft</button>
+                        <button type="button" id="cancel-message-btn" class="btn btn-espresso-secondary">Cancel</button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </main>
+
+          <footer class="home-footer">
+            <p id="copyright-trigger" class="footer-copy">© 2026 Ruturaj Madewar · Maharashtra, India</p>
+          </footer>
+        </div>
+      </div>
+
+      <!-- SCREEN 2: W2 Pure White 2-Column Visual Projects Gallery -->
+      <div id="screen-projects" class="screen screen-projects" aria-hidden="true" inert>
+        <header class="gallery-topbar">
+          <div class="container gallery-topbar-inner">
+            <button
+              type="button"
+              id="gallery-back-btn"
+              class="icon-btn"
+              aria-label="Back to home"
+            >
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M15.5 10h-11M9 5.5L4.5 10 9 14.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <h1 class="gallery-title">Projects</h1>
+            <button
+              type="button"
+              id="gallery-search-toggle"
+              class="icon-btn"
+              aria-label="Search projects"
+              aria-expanded="false"
+              aria-controls="gallery-search-collapse"
+            >
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.65" />
+                <path d="M13.2 13.2L16.5 16.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="gallery-search-collapse" class="gallery-search-collapse" aria-hidden="true">
+            <div class="gallery-search-collapse-inner">
+              <div class="container gallery-search-bar">
+                <label for="projects-search" class="sr-only">Search projects</label>
+                <input
+                  type="search"
+                  id="projects-search"
+                  class="field-input gallery-search-input"
+                  placeholder="Search projects by name or description..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <main class="gallery-main">
+          <div class="container gallery-container">
+            <div class="division-strip" role="tablist" aria-label="Filter projects">
+              <div id="division-indicator" class="division-indicator" aria-hidden="true"></div>
+              <button type="button" role="tab" class="division-tab" data-category="All" aria-selected="true">All</button>
+              <button type="button" role="tab" class="division-tab" data-category="Web" aria-selected="false">Web</button>
+              <button type="button" role="tab" class="division-tab" data-category="Android" aria-selected="false">Android</button>
+            </div>
+
+            <div id="gallery-empty" class="gallery-empty">
+              <p class="gallery-empty-title">Nothing here yet.</p>
+              <p class="gallery-empty-copy">
+                I just started this new site. I'll add my web and Android apps here as I finish cleaning them up.
+              </p>
+              <a
+                href="https://github.com/ruturaj-madewar"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="quiet-link"
+              >
+                <span>Visit GitHub</span>
+                <svg class="icon icon-sm" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+
+            <div id="projects-grid" class="projects-grid" aria-live="polite" hidden></div>
+
+            <div id="projects-more-wrap" class="projects-more-wrap" hidden>
+              <button type="button" id="projects-more-btn" class="btn btn-secondary">
+                Load more
+              </button>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Project Detail Sheet (#project/<id>) -->
+    <div id="project-overlay" class="overlay" hidden>
+      <div id="project-backdrop" class="backdrop" aria-hidden="true"></div>
+      <aside
+        id="project-sheet"
+        class="sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sheet-title"
+        tabindex="-1"
+      >
+        <div class="sheet-handle-wrap" aria-hidden="true">
+          <div class="sheet-handle"></div>
+        </div>
+        <div class="sheet-header">
+          <div class="sheet-title-wrap">
+            <h2 id="sheet-title" class="sheet-title"></h2>
+            <p id="sheet-meta" class="sheet-meta"></p>
+          </div>
+          <button type="button" id="sheet-close-btn" class="icon-btn" aria-label="Close project details">
+            <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5.5 5.5l9 9M14.5 5.5l-9 9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+        <div id="sheet-body" class="sheet-body"></div>
+        <div id="sheet-footer" class="sheet-footer"></div>
+      </aside>
+    </div>
+
+    <!-- Hidden Owner CMS Modal (#owner or 5-tap on copyright) -->
+    <div id="owner-overlay" class="overlay" hidden>
+      <div id="owner-backdrop" class="backdrop" aria-hidden="true"></div>
+      <section
+        id="owner-modal"
+        class="owner-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="owner-title"
+        tabindex="-1"
+      >
+        <div class="owner-header">
+          <div>
+            <h2 id="owner-title" class="sheet-title">Manage Projects</h2>
+            <p class="sheet-meta">ruturaj-madewar/ruturaj-madewar.github.io</p>
+          </div>
+          <div class="owner-header-actions">
+            <button type="button" id="owner-signout-btn" class="btn btn-secondary btn-compact" hidden>
+              Sign Out
+            </button>
+            <button type="button" id="owner-close-btn" class="icon-btn" aria-label="Close owner modal">
+              <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5.5 5.5l9 9M14.5 5.5l-9 9" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="owner-body" class="owner-body"></div>
+      </section>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+      <span id="toast-text"></span>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
