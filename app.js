@@ -31,7 +31,16 @@ const SVG_NS = 'http://www.w3.org/2000/svg';
 // Optional Web3Forms endpoint slot (leave empty to use mailto: draft by default).
 // 1. Create a free access key at https://web3forms.com
 // 2. Replace the empty string below with your public Web3Forms access key.
-const WEB3FORMS_ACCESS_KEY = '';
+const WEB3FORMS_ACCESS_KEY = '309bfe7d-3d6d-45ae-8b47-5931447107fd';
+
+// Google Analytics 4 (external gtag.js loaded in index.html; no inline script)
+const GA_MEASUREMENT_ID = 'G-2ZT1KQ5YPF';
+window.dataLayer = window.dataLayer || [];
+function gtag() {
+  window.dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', GA_MEASUREMENT_ID);
 
 const state = {
   projects: [],

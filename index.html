@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;"
+      content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com https://api.web3forms.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;"
     />
     <meta name="referrer" content="no-referrer" />
     <title>Ruturaj Madewar</title>
@@ -29,6 +29,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZT1KQ5YPF"></script>
   </head>
   <body id="top">
     <div id="app-viewport" class="app-viewport">
@@ -198,7 +199,7 @@
                       </div>
                       <p id="contact-error" class="form-error" role="alert" hidden></p>
                       <div class="form-actions">
-                        <button type="submit" class="btn btn-espresso-primary">Open Email Draft</button>
+                        <button type="submit" class="btn btn-espresso-primary">Send Message</button>
                         <button type="button" id="cancel-message-btn" class="btn btn-espresso-secondary">Cancel</button>
                       </div>
                     </form>
