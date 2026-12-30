@@ -8,7 +8,7 @@
     "pinned": false,
     "liveUrl": "https://ruturaj-madewar.github.io/filetopdf/",
     "apkUrl": "",
-    "repoUrl": "",
+    "repoUrl": "https://github.com/ruturaj-madewar/filetopdf",
     "summary": "Free browser PDF tools with no file uploads.",
     "description": "Most free PDF sites on mobile are slow, covered in ads, or make you upload private documents to a server. I made FileToPDF so everything runs directly inside the phone browser with nothing leaving the device. It includes 7 tools: Photos to PDF with scan filters, Merge, Organize and Split, Compress, PDF to Images ZIP, Watermarks and Page Numbers, and Finger Sign. You can also pass a finished PDF straight into the next tool without downloading it again.",
     "tech": [],
