@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "filetopdf",
+    "name": "FileToPDF",
+    "version": "v1.0",
+    "category": "Web",
+    "published": true,
+    "pinned": false,
+    "liveUrl": "",
+    "apkUrl": "",
+    "repoUrl": "",
+    "summary": "",
+    "description": "",
+    "tech": [],
+    "license": "MIT",
+    "changelog": [
+      {
+        "version": "v1.0",
+        "date": "2026-12",
+        "note": "Initial release."
+      }
+    ],
+    "screenshots": []
+  }
+]
